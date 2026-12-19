@@ -118,7 +118,7 @@ bool TVPInputString(const ttstr &caption, const ttstr &prompt,
 		142, 54, 52, 14, IDOK, 0x0080, L"OK");
 	// 4. Cancel
 	PushItem(t, WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_PUSHBUTTON,
-		200, 54, 52, 14, IDCANCEL, 0x0080, L"\x30ad\x30e3\x30f3\x30bb\x30eb"); // "キャンセル"
+		200, 54, 52, 14, IDCANCEL, 0x0080, L"Cancel");
 
 	tInputDlgData data;
 	data.def = wdef;
