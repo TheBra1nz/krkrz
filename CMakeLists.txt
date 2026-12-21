@@ -469,8 +469,12 @@ elseif (KRKRZ_VARIANT STREQUAL "LIB")
 else()
 	set(KRKRZ_PLATFORM_LABEL "SDL3")
 endif()
-set(KRKRZ_PRODUCT_NAME
-    "TVP(KIRIKIRI) Z Core Wamsoft Edition / Scripting Platform for ${KRKRZ_PLATFORM_LABEL}")
+set(KRKRZ_PRODUCT_NAME "" CACHE STRING
+    "Product name in version information (empty = platform default)")
+if (KRKRZ_PRODUCT_NAME STREQUAL "")
+	set(KRKRZ_PRODUCT_NAME
+	    "TVP(KIRIKIRI) Z Core Wamsoft Edition / Scripting Platform for ${KRKRZ_PLATFORM_LABEL}")
+endif()
 
 configure_file(
     ${CMAKE_CURRENT_SOURCE_DIR}/cmake/krkrz_version.h.in
